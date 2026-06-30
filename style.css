@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+.container{
+    background: url(./images/logo.png) no-repeat 95% -5%;
+    height: 400px;
+    padding: 5% 0px 0px 50px;
+}
+.attach-bg{
+    background: url(./images/logo-2.png) rgb(212, 210, 209) center no-repeat fixed;
+    height: 400px;
+}
+.white-space{
+    height: 500px;
+}
